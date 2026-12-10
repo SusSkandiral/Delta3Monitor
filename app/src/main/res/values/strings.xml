@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Delta 3 Monitor</string>
+    <string name="widget_1_name">Delta 3: Мини (2×1)</string>
+    <string name="widget_2_name">Delta 3: Базовый (3×2)</string>
+    <string name="widget_3_name">Delta 3: Розетки и управление (4×2)</string>
+    <string name="widget_4_name">Delta 3: Полный хаб (4×4)</string>
+</resources>

@@ -1,0 +1,3 @@
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
+-keepclassmembers class kotlinx.serialization.json.** { *; }
+-keep class org.eclipse.paho.client.mqttv3.** { *; }
